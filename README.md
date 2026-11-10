@@ -1,9 +1,8 @@
 
 <div align="center">
   
-  <sub>art by: [saiscribbles](https://www.tumblr.com/saiscribbles)</sub>
-  
-  ![art: saiscribbles](https://i.postimg.cc/WbYtkzYB/Thanks.gif)
+ 
+  ![Pomni Cookie](https://i.postimg.cc/fWqk30pt/crk-pomni.jpg)
 
 </p>
 <p align="center">
