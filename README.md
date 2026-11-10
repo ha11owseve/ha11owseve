@@ -29,9 +29,7 @@ Normally, you can find me just about anywhere on the safe server (or on the rare
 
 C+H is always welcome, however all I ask is that you don't cover my ponies for prolonged amounts of time ![emoji](https://i.postimg.cc/PJkJhfQP/ezgif-1d117340a9cd3cfb.gif)
 
-I have [suspected] AuDHD, and I am a *very* awkward person, so please bare with me :')
-
-As you can tell I like Spinel lots!! very big comf. character for me as well as [pudding á la mode cookie](https://cookierun.wiki/w/Pudding_%C3%A0_la_Mode_Cookie) ![emoji](https://i.postimg.cc/44hpgms3/blushing.gif)
+I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please bare with me :')
 
 </details>
 
