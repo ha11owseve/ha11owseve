@@ -10,7 +10,7 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=ff69b4&label=⋆˙⟡🩷ㅤ)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=f8f955&label=⋆˙⟡🎪ㅤ)
 
 
 [dni](https://rentry.co/basicdni-criteria)
@@ -18,7 +18,7 @@
 ![divider](https://i.postimg.cc/GmZTsxw4/red.gif)
 <details>
 
-<summary>$\text{\color{#ff69b4}about me !}$ 
+<summary>$\text{\color{#f8f955}about me !}$ 
 </summary>
 
 
@@ -36,7 +36,7 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 <details>
 
-<summary>$\text{\color{#ff69b4}interests !}$ 
+<summary>$\text{\color{#f8f955}interests !}$ 
 </summary>
 
 # games
@@ -54,7 +54,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 <details>
 
-<summary>$\text{\color{#ff69b4}links !}$ 
+<summary>$\text{\color{#f8f955}links !}$ 
 </summary>
 
 
