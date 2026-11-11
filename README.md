@@ -15,7 +15,7 @@
 
 [dni](https://rentry.co/basicdni-criteria)
 
-![divider](https://i.postimg.cc/dtKj0SP3/divider.gif)
+![divider](https://i.postimg.cc/GmZTsxw4/red.gif)
 <details>
 
 <summary>$\text{\color{#ff69b4}about me !}$ 
@@ -32,7 +32,7 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 </details>
 
-![divider](https://i.postimg.cc/dtKj0SP3/divider.gif)
+![divider](https://i.postimg.cc/x1WNb3DJ/Blue.gif)
 
 <details>
 
@@ -50,7 +50,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/dtKj0SP3/divider.gif)
+![divider](https://i.postimg.cc/GmZTsxw4/red.gif)
 
 <details>
 
@@ -65,7 +65,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/dtKj0SP3/divider.gif)
+![divider](https://i.postimg.cc/x1WNb3DJ/Blue.gif)
 
 ![pony](https://i.postimg.cc/1zp9ytp8/output-onlinegiftools-(4).gif)
 
