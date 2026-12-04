@@ -2,15 +2,14 @@
 <div align="center">
   
  
-  ![Pomni Cookie](https://i.postimg.cc/fWqk30pt/crk-pomni.jpg)
-
+  ![Povidone-iodine Cookie](https://i.postimg.cc/SKnpw2jD/me-and-you.jpg)
 </p>
 <p align="center">
 </p>
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=f8f955&label=⋆˙⟡🎪ㅤ)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=FF2B5E&label=⋆˙⟡💉ㅤ)
 
 
 [dni](https://rentry.co/basicdni-criteria)
