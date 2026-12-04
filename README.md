@@ -65,7 +65,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/x1WNb3DJ/Blue.gif)
+![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
 
 ![pony](https://i.postimg.cc/2yJDkNLr/pony-town-pomni-lie-zzz-blinking-padded-4x-transparent.gif)
 
