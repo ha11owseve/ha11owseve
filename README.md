@@ -18,7 +18,7 @@
 ![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
 <details>
 
-<summary>$\text{\color{#f8f955}about me !}$ 
+<summary>$\text{\color{#FF2B5E}about me !}$ 
 </summary>
 
 
@@ -36,7 +36,7 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 <details>
 
-<summary>$\text{\color{#f8f955}interests !}$ 
+<summary>$\text{\color{#FF2B5E}interests !}$ 
 </summary>
 
 # games
@@ -54,7 +54,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 <details>
 
-<summary>$\text{\color{#f8f955}links !}$ 
+<summary>$\text{\color{#FF2B5E}links !}$ 
 </summary>
 
 
