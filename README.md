@@ -15,7 +15,7 @@
 
 [dni](https://rentry.co/basicdni-criteria)
 
-![divider](https://i.postimg.cc/GmZTsxw4/red.gif)
+![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
 <details>
 
 <summary>$\text{\color{#f8f955}about me !}$ 
@@ -32,7 +32,7 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 </details>
 
-![divider](https://i.postimg.cc/x1WNb3DJ/Blue.gif)
+![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
 
 <details>
 
@@ -41,7 +41,7 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 # games
 
-League of Legends, Splatoon3, Tomodachi Life, Minecraft, Doki Doki Literature Club!, Cuphead, Animal Crossing New Horizons, 60 Seconds/Parsecs!, Mario Kart 8 Deluxe, Mario Kart Wii, Cookie Run: Kingdom, Cookie Run: Witches Castle
+League of Legends, Splatoon3, Tomodachi Life, Minecraft, Doki Doki Literature Club!, Cuphead, Animal Crossing New Horizons, 60 Seconds/Parsecs!, Mario Kart 8 Deluxe, Mario Kart Wii, Cookie Run: Kingdom, Cookie Run: Witches Castle, Cookie Run: Ovenbreak
 
 # Shows/Movies
 
@@ -50,7 +50,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/GmZTsxw4/red.gif)
+![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
 
 <details>
 
