@@ -14,7 +14,7 @@
 
 [dni](https://rentry.co/basicdni-criteria)
 
-![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
+![divider](https://i.postimg.cc/SRskD6M7/c51dfb467d0046b245f8d60d8ddb2bd604d08fed.gif)
 <details>
 
 <summary>$\text{\color{#60cd5e}about me !}$ 
@@ -31,7 +31,7 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 </details>
 
-![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
+![divider](https://i.postimg.cc/SRskD6M7/c51dfb467d0046b245f8d60d8ddb2bd604d08fed.gif)
 
 <details>
 
@@ -49,7 +49,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
+![divider](https://i.postimg.cc/SRskD6M7/c51dfb467d0046b245f8d60d8ddb2bd604d08fed.gif)
 
 <details>
 
@@ -64,9 +64,9 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
+![divider](https://i.postimg.cc/SRskD6M7/c51dfb467d0046b245f8d60d8ddb2bd604d08fed.gif)
 
-![pony](https://i.postimg.cc/XqdHRFMp/pavi.gif)
+![hi](https://i.postimg.cc/wxV122SP/Umm.jpg)
 
 
 ![pink paradise blinkie](https://i.postimg.cc/nzLbM93h/3765750z7b4hr3ekd.gif) ![cola blinkie](https://i.postimg.cc/q7v46FRH/cola-blinkie.gif) ![bubblewrap blinkie](https://i.postimg.cc/Y9JHVqxc/bubblewrap-blinkie.gif) ![music blinkie](https://i.postimg.cc/KYjh8gqG/976336iiof8g9a9g.gif) 
