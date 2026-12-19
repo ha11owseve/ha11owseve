@@ -2,14 +2,14 @@
 <div align="center">
   
  
-  ![Povidone-iodine Cookie](https://i.postimg.cc/SKnpw2jD/me-and-you.jpg)
+  ![vendetta](https://i.postimg.cc/c18D8K2N/vnedetta4.gif)
 </p>
 <p align="center">
 </p>
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=FF2B5E&label=⋆˙⟡💉ㅤ)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=60cd5e&label=⋆˙⟡fiendsㅤ)
 
 
 [dni](https://rentry.co/basicdni-criteria)
@@ -17,7 +17,7 @@
 ![divider](https://i.postimg.cc/cCXYgbZM/fb01c0e3.gif)
 <details>
 
-<summary>$\text{\color{#FF2B5E}about me !}$ 
+<summary>$\text{\color{#60cd5e}about me !}$ 
 </summary>
 
 
@@ -35,7 +35,7 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 <details>
 
-<summary>$\text{\color{#FF2B5E}interests !}$ 
+<summary>$\text{\color{#60cd5e}interests !}$ 
 </summary>
 
 # games
@@ -53,7 +53,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 <details>
 
-<summary>$\text{\color{#FF2B5E}links !}$ 
+<summary>$\text{\color{#60cd5e}links !}$ 
 </summary>
 
 
