@@ -9,15 +9,15 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=60cd5e&label=⋆˙⟡fiendsㅤ)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=2ec6fd&label=⋆˙⟡friendsㅤ)
 
 
 [dni](https://rentry.co/basicdni-criteria)
 
-![divider](https://i.postimg.cc/SRskD6M7/c51dfb467d0046b245f8d60d8ddb2bd604d08fed.gif)
+![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
 <details>
 
-<summary>$\text{\color{#60cd5e}about me !}$ 
+<summary>$\text{\color{#2ec6fd}about me !}$ 
 </summary>
 
 
@@ -31,11 +31,11 @@ I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please b
 
 </details>
 
-![divider](https://i.postimg.cc/SRskD6M7/c51dfb467d0046b245f8d60d8ddb2bd604d08fed.gif)
+![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
 
 <details>
 
-<summary>$\text{\color{#60cd5e}interests !}$ 
+<summary>$\text{\color{#2ec6fd}interests !}$ 
 </summary>
 
 # games
@@ -49,11 +49,11 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/SRskD6M7/c51dfb467d0046b245f8d60d8ddb2bd604d08fed.gif)
+![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
 
 <details>
 
-<summary>$\text{\color{#60cd5e}links !}$ 
+<summary>$\text{\color{#2ec6fd}links !}$ 
 </summary>
 
 
