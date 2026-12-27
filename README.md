@@ -29,6 +29,8 @@ C+H is always welcome, however all I ask is that you don't cover my ponies for p
 
 I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please bare with me :')
 
+Outside of PonyTown though, I make web graphics! Blinkies, Stamps & Buttons to be specific
+
 </details>
 
 ![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
