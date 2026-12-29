@@ -14,7 +14,14 @@
 
 [dni](https://rentry.co/basicdni-criteria)
 
-![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
+
+‎ ‎ ‎ [新book](https://ha11owseve.atabook.org)
+‎ ‎ ‎ ‎ [strawpage](https://hallowseve.straw.page/)
+‎ ‎ ‎ ‎ [planetminecraft](https://www.planetminecraft.com/member/ha11owseve)
+ ‎ ‎ ‎ ‎ ‎[resource rentry](rentry.co/evesresources)
+  ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
+
+
 <details>
 
 <summary>$\text{\color{#2ec6fd}about me !}$ 
@@ -33,7 +40,6 @@ Outside of PonyTown though, I make web graphics! Blinkies, Stamps & Buttons to b
 
 </details>
 
-![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
 
 <details>
 
@@ -51,26 +57,7 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 
 </details>
 
-![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
 
-<details>
-
-<summary>$\text{\color{#2ec6fd}links !}$ 
-</summary>
-
-
-‎ ‎ ‎ [atabook](https://ha11owseve.atabook.org)
-‎ ‎ ‎ ‎ [strawpage](https://hallowseve.straw.page/)
-‎ ‎ ‎ ‎ [planetminecraft](https://www.planetminecraft.com/member/ha11owseve)
- ‎ ‎ ‎ ‎ ‎[resource rentry](rentry.co/evesresources)
-  ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
-
-
-</details>
-
-![divider](https://i.postimg.cc/cHtgwJW1/42f8e5ef167ad5079341b1a41dab5e445baf6ea7.gif)
-
-![hi](https://i.postimg.cc/wxV122SP/Umm.jpg)
 
 
 
