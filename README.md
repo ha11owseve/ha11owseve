@@ -17,7 +17,6 @@
 
 ‎ ‎ ‎ [新book](https://ha11owseve.atabook.org)
 ‎ ‎ ‎ ‎ [strawpage](https://hallowseve.straw.page/)
-‎ ‎ ‎ ‎ [planetminecraft](https://www.planetminecraft.com/member/ha11owseve)
  ‎ ‎ ‎ ‎ ‎[resource rentry](rentry.co/evesresources)
   ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
 
