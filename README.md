@@ -2,14 +2,14 @@
 <div align="center">
   
  
-  ![charlotte](https://i.postimg.cc/c1mZTSJy/ezgif-89b34e6d7313373e.gif)
+  ![yukari](https://i.postimg.cc/D0pDpH6k/yukari.jpg)
 </p>
 <p align="center">
 </p>
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=2ec6fd&label=⋆˙⟡friendsㅤ)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=2ec6fd&label=⋆˙⟡)
 
 
 [dni](https://rentry.co/basicdni-criteria)
