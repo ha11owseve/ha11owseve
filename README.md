@@ -20,6 +20,7 @@
  ‎ ‎ ‎ ‎ ‎[resource rentry](https://rentry.co/evesresources)
   ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
 
+$\text{\color{#ae9bc9}about me !}$
 
 <details>
 
