@@ -9,7 +9,7 @@
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=2ec6fd&label=⋆˙⟡)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
 
 [dni](https://rentry.co/basicdni-criteria)
@@ -24,7 +24,7 @@
 
 <details>
 
-<summary>$\text{\color{#2ec6fd}about me !}$ 
+<summary>$\text{\color{#ae9bc9}about me !}$ 
 </summary>
 
 
@@ -43,7 +43,7 @@ Outside of PonyTown though, I make web graphics! Blinkies, Stamps & Buttons to b
 
 <details>
 
-<summary>$\text{\color{#2ec6fd}interests !}$ 
+<summary>$\text{\color{#ae9bc9}interests !}$ 
 </summary>
 
 # games
