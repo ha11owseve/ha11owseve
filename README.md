@@ -20,7 +20,7 @@
  ‎ ‎ ‎ ‎ ‎[resource rentry](https://rentry.co/evesresources)
   ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
 
-$\text{\color{#ae9bc9}about me !}$
+$\text{\color{#ae9bc9}please don't nag me about supporter limit help! It's likely I will just block you !}$
 
 <details>
 
