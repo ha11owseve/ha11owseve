@@ -15,9 +15,9 @@
 [dni](https://rentry.co/basicdni-criteria)
 
 
-‎ ‎ ‎ [新book](https://ha11owseve.atabook.org)
+‎ ‎ ‎ [新book](https://hallowseve.atabook.org/)
 ‎ ‎ ‎ ‎ [strawpage](https://hallowseve.straw.page/)
- ‎ ‎ ‎ ‎ ‎[resource rentry](https://rentry.co/evesresources)
+ ‎ ‎ ‎ ‎ ‎[ rentry](https://rentry.co/ha11owseve)
   ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
 
 $\text{\color{#ae9bc9}please don't nag me about supporter limit help! It's likely I will just block you !}$
