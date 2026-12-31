@@ -14,10 +14,6 @@
 
 [dni](https://rentry.co/basicdni-criteria)
 
-
-$\text{\color{#ae9bc9}please don't nag me about supporter limit help! It's likely I will just block you !}$
-$\text{\color{#ae9bc9}I play PonyTown to make skins + spend time with my friends, not help people with their island limits.}$
-
 <details>
 
 <summary>$\text{\color{#ae9bc9}about me !}$ 
