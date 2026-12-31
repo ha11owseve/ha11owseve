@@ -15,11 +15,6 @@
 [dni](https://rentry.co/basicdni-criteria)
 
 
-‎ ‎ ‎ [新book](https://hallowseve.atabook.org/)
-‎ ‎ ‎ ‎ [strawpage](https://hallowseve.straw.page/)
- ‎ ‎ ‎ ‎ ‎[ rentry](https://rentry.co/ha11owseve)
-  ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
-
 $\text{\color{#ae9bc9}please don't nag me about supporter limit help! It's likely I will just block you !}$
 $\text{\color{#ae9bc9}I play PonyTown to make skins + spend time with my friends, not help people with their island limits.}$
 
@@ -59,6 +54,11 @@ Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Po
 </details>
 
 
+
+‎ ‎ ‎ [新book](https://hallowseve.atabook.org/)
+‎ ‎ ‎ ‎ [strawpage](https://hallowseve.straw.page/)
+ ‎ ‎ ‎ ‎ ‎[ rentry](https://rentry.co/ha11owseve)
+  ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
 
 
 
