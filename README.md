@@ -1,6 +1,6 @@
 
 
-<img align="left" src="https://i.postimg.cc/XJJ8KFhg/yukaroo.png"> 
+<img align="left" src="https://i.postimg.cc/Bb2Mt3RF/yukaro-200.png"> 
 ㅤ
 ㅤ
 
@@ -65,9 +65,6 @@
 
 
 
-‎ ‎ ‎ ㅤㅤ[新book](https://hallowseve.atabook.org/)
-‎ ‎ㅤㅤㅤ‎ ‎ [strawpage](https://hallowseve.straw.page/)
- ㅤㅤ ‎ ‎ ‎ ‎[ rentry](https://rentry.co/ha11owseve)
- ㅤㅤ ‎ ‎ ‎ ‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
+‎ ‎ ‎ ㅤㅤ[新book](https://hallowseve.atabook.org/) ‎ [strawpage](https://hallowseve.straw.page/) ‎[ rentry](https://rentry.co/ha11owseve)‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
 
  </div>
