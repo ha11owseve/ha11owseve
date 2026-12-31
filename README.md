@@ -59,6 +59,8 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤrevamping this im so sorry.
 
 <div align="center">
+
+ 
 ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
 
