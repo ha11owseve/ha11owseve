@@ -5,7 +5,11 @@
 ㅤ
 
 revamping this im so sorry.
+
+
 ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
+
+
 [新book](https://hallowseve.atabook.org/) ‎ [strawpage](https://hallowseve.straw.page/) ‎[ rentry](https://rentry.co/ha11owseve)‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
 ㅤ
 ㅤ
