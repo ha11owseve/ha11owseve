@@ -32,8 +32,6 @@ C+H is always welcome, however all I ask is that you don't cover my ponies for p
 
 I have ausitm + [suspected] ADHD , and I am a *very* awkward person, so please bare with me :')
 
-Outside of PonyTown though, I make web graphics! Blinkies, Stamps & Buttons to be specific
-
 </details>
 
 
@@ -48,7 +46,7 @@ League of Legends, Splatoon3, Tomodachi Life, Minecraft, Doki Doki Literature Cl
 
 # Shows/Movies
 
-Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Pony, iCarly, Victorious, Jessie, Hollywood Arts, Monster High, Ever After High, Coraline, Wildwood, Corpse Bride, Nightmare before Christmas, South Park, The Amazing Digital Circus, Knights of Guinevere, Madoka Magica, The Amazing World of Gumball, Making Fiends, Arcane
+Steven Universe, Winx Club, Sailor Moon, Tokyo Mew Mew, Lucky Star, My Little Pony, iCarly, Victorious, Jessie, Yuyushiki Hollywood Arts, Monster High, Ever After High, Coraline, Wildwood, Corpse Bride, Nightmare before Christmas, South Park, The Amazing Digital Circus, Knights of Guinevere, Madoka Magica, The Amazing World of Gumball, Making Fiends, Arcane
 
 
 </details>
