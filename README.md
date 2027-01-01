@@ -22,7 +22,7 @@
 <img align="left" src="https://i.postimg.cc/DZQBPCWN/bottom.png">ㅤ
 ㅤ
 ㅤ
-ㅤ
+ㅤ$\color{#9f8cd7}{\textsf{WIP}}$$
 ㅤ
 ㅤ
 ㅤ
