@@ -10,6 +10,8 @@
   
       ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
+<details><summary>Toggle me!</summary>Peek a boo!</details>
+
 
   <a href="https://hallowseve.atabook.org/"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
 <a href="https://rentry.co/ha11owseve/"><img src="https://img.shields.io/badge/rentry-rgba(0,0,0,0,)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
