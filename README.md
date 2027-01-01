@@ -2,6 +2,7 @@
 <img src="https://i.postimg.cc/6pTbxLSv/hurrah.png"> 
 
 <img align="left" src="https://i.postimg.cc/Bb2Mt3RF/yukaro-200.png"> 
+<img align="left" src="https://i.postimg.cc/zDKLDV6w/tytyl.png"> 
 
 ㅤ
 ㅤ
@@ -21,28 +22,7 @@ $\color{#9f8cd7}{\textsf{WIP}}$
 <a href="https://hallowseve.straw.page/"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>ㅤ
 ㅤ
 </div>
-ㅤ
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<img align="left" src="https://i.postimg.cc/DZQBPCWN/bottom.png"> 
+<img src="https://i.postimg.cc/DZQBPCWN/bottom.png"> 
 
 ㅤ
 ㅤ
