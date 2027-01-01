@@ -6,7 +6,7 @@
 ㅤ
 ㅤ
 
-$\color{#F0F8FF}{\textsf{Alice Blue}}$
+$\color{#ae9bc9}{\textsf{wip}}$
   
       ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
