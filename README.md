@@ -24,7 +24,7 @@ $\color{#9f8cd7}{\textsf{WIP}}$
 </div>
 
 
-<img src="https://i.postimg.cc/DZQBPCWN/bottom.png"> 
+<img align="left" src="https://i.postimg.cc/DZQBPCWN/bottom.png"> 
 
 ㅤ
 ㅤ
