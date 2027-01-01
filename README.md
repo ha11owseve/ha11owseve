@@ -5,9 +5,6 @@
 
 ㅤ
 ㅤ
-<div align="center">
-
-
 
 $\color{#9f8cd7}{\textsf{WIP}}$
 
@@ -20,8 +17,6 @@ $\color{#9f8cd7}{\textsf{WIP}}$
 <a href="https://ha11owseve.tumblr.com/"><img src="https://img.shields.io/badge/tumblr-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
 <a href="https://hallowseve.straw.page/"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>ㅤ
 ㅤ
-</div>
-
 <br clear="left"/>
 
 <img align="left" src="https://i.postimg.cc/DZQBPCWN/bottom.png">ㅤ
