@@ -2,7 +2,6 @@
 <img src="https://i.postimg.cc/6pTbxLSv/hurrah.png"> 
 
 <img align="left" src="https://i.postimg.cc/Bb2Mt3RF/yukaro-200.png"> 
-<img align="left" src="https://i.postimg.cc/zDKLDV6w/tytyl.png"> 
 
 ㅤ
 ㅤ
