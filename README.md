@@ -17,8 +17,7 @@ revamping this im so sorry.
 ㅤ
 ㅤㅤ
 ㅤㅤ
-ㅤ$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
-
+$\color{#F0F8FF}{\textsf{Alice Blue}}$
 ㅤ
 ㅤ
 ㅤ
