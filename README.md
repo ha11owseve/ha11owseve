@@ -3,11 +3,13 @@
 <img align="left" src="https://i.postimg.cc/Bb2Mt3RF/yukaro-200.png"> 
 ㅤ
 ㅤ
+ㅤ
+<div align="center">
 
 $\color{#9f8cd7}{\textsf{WIP}}$
-ㅤ
 
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
+  
+ ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
 
   <a href="https://hallowseve.atabook.org/"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
@@ -15,7 +17,7 @@ $\color{#9f8cd7}{\textsf{WIP}}$
 <a href="https://ha11owseve.tumblr.com/"><img src="https://img.shields.io/badge/tumblr-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
 <a href="https://hallowseve.straw.page/"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>ㅤ
 ㅤ
-ㅤ
+</div>
 ㅤ
 ㅤ
 ㅤ
