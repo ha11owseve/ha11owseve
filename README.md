@@ -22,6 +22,8 @@ $\color{#9f8cd7}{\textsf{WIP}}$
 <a href="https://hallowseve.straw.page/"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>ㅤ
 ㅤ
 </div>
+
+
 <img src="https://i.postimg.cc/DZQBPCWN/bottom.png"> 
 
 ㅤ
