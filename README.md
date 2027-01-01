@@ -1,7 +1,5 @@
 
-<img align="left" src="https://i.postimg.cc/sxrpc8vM/Yello.png"> 
 
-ㅤ
 <div align="center">
   
   
