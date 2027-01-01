@@ -6,7 +6,7 @@
 
 ㅤ
 ㅤ
-<div align="left">
+<div align="center">
 
 
 
