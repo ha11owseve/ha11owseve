@@ -24,7 +24,7 @@
 ㅤ
 ㅤ$\color{#9f8cd7}{\textsf{WIP}}$$
 ㅤ
-ㅤ
+ㅤ$\color{#F0F8FF}{\textsf{Alice Blue}}$
 ㅤ
 ㅤ
 ㅤ
