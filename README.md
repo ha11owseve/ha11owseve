@@ -1,10 +1,11 @@
 
+<img src="https://i.postimg.cc/6pTbxLSv/hurrah.png"> 
 
 <img align="left" src="https://i.postimg.cc/Bb2Mt3RF/yukaro-200.png"> 
+
 ㅤ
 ㅤ
-ㅤ
-<div align="center">
+<div align="left">
 
 
 
