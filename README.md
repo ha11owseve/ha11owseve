@@ -16,7 +16,8 @@ $\color{#ae9bc9}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
 <a href="https://ha11owseve.tumblr.com/"><img src="https://img.shields.io/badge/tumblr-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
 <a href="https://hallowseve.straw.page/"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>ㅤㅤ
 
-<img src="https://i.postimg.cc/cLM8NSpj/Yukari-Stamp-1.gif"> <img src="https://i.postimg.cc/cLM8NSpj/Yukari-Stamp-1.gif"> 
+<img src="https://i.postimg.cc/cLM8NSpj/Yukari-Stamp-1.gif"> <img src="https://i.postimg.cc/T3qWX6zF/Yukari-Stamp-2.gif"> <img src="https://i.postimg.cc/Bnc1G0rz/Yukari-Stamp-3.gif"> 
+
 
 
 <br clear="left"/>
