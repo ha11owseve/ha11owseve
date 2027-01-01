@@ -4,7 +4,9 @@
 ㅤ
 ㅤ
 ㅤ
-<div align="center">
+<div align="left">
+
+
 
 $\color{#9f8cd7}{\textsf{WIP}}$
 
