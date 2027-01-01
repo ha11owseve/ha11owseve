@@ -6,7 +6,7 @@
 ㅤ
 ㅤ
 
-            $\color{#ae9bc9}{\textsf{wip}}$
+               $\color{#ae9bc9}{\textsf{wip}}$
   
       ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
