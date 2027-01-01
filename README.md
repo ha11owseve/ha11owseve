@@ -10,11 +10,10 @@ revamping this im so sorry.
 ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
 
-[新book](https://hallowseve.atabook.org/) ‎ [strawpage](https://hallowseve.straw.page/) ‎[ rentry](https://rentry.co/ha11owseve)‎ ‎[tumblr](https://ha11owseve.tumblr.com/)
-ㅤ
-ㅤ
-ㅤ
-ㅤ
+  <a href="https://hallowseve.atabook.org/"><img src="https://img.shields.io/badge/新book-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
+<a href="https://rentry.co/ha11owseve/"><img src="https://img.shields.io/badge/rentry-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
+<a href="https://ha11owseve.tumblr.com/"><img src="https://img.shields.io/badge/tumblr-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>
+<a href="https://hallowseve.straw.page/"><img src="https://img.shields.io/badge/strawpage-rgba(0,0,0,0)?style=flat-square&labelColor=rgba(0,0,0,0)&color=rgba(0,0,0,0)" /></a>ㅤ
 ㅤ
 ㅤㅤ
 ㅤㅤ
