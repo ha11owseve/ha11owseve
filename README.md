@@ -2,10 +2,11 @@
 <img align="left" src="https://i.postimg.cc/Vk8s7gkF/291x303.png"> 
 
 ㅤ
-ㅤ
+<div align="center">
+  ㅤ
 $\color{#ae9bc9}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
   
-        ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
 <details><summary>Interests</summary>Wip sorry</details>
 
