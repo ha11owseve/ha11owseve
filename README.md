@@ -27,10 +27,7 @@ $\color{#ae9bc9}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
 <img src="https://i.postimg.cc/cLM8NSpj/Yukari-Stamp-1.gif"> <img src="https://i.postimg.cc/T3qWX6zF/Yukari-Stamp-2.gif"> <img src="https://i.postimg.cc/Bnc1G0rz/Yukari-Stamp-3.gif"> 
 
 
-
-
-
-ㅤ
+ㅤ<img src="https://i.postimg.cc/mgr46gH0/pony-town-yukari-hinata-trot-blinking-padded-4x-transparent.gif">
 ㅤ
 ㅤ
 ㅤ
