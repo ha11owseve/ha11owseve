@@ -1,7 +1,7 @@
 
-<img src="https://i.postimg.cc/6pTbxLSv/hurrah.png"> 
+<img src="https://i.postimg.cc/k52HW3dJ/700x95.png"> 
 
-<img align="left" src="https://i.postimg.cc/Bb2Mt3RF/yukaro-200.png"> 
+<img align="left" src="https://i.postimg.cc/Vk8s7gkF/291x303.png"> 
 
 ㅤ
 ㅤ
@@ -20,7 +20,7 @@ $\color{#ae9bc9}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
 
 <br clear="left"/>
 
-<img align="left" src="https://i.postimg.cc/DZQBPCWN/bottom.png">ㅤ
+<img align="left" src="https://i.postimg.cc/3NFf332F/reverse.png">ㅤ
 
 ㅤ
 ㅤ
