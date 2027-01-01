@@ -14,7 +14,8 @@ $\color{#ae9bc9}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
   $\color{#ae9bc9}{\textsf{Madoka Magica, Monster High/Ever After High,}}$
   $\color{#ae9bc9}{\textsf{The Ghost and Molly McGee, Miraculous Ladybug,}}$
   $\color{#ae9bc9}{\textsf{Star vs. the Forces of Evil, Lucky Star, League of legends,}}$
-  $\color{#ae9bc9}{\textsf{Doki Doki Literature Club, Splatoon[3], LDShadowLady, Empires SMP, Hermitcraft, Life Series}}$
+  $\color{#ae9bc9}{\textsf{Doki Doki Literature Club, Splatoon[3], LDShadowLady,}}$
+  $\color{#ae9bc9}{\textsf{Empires SMP, Hermitcraft, Life Series}}$
   
   </details>
 
