@@ -6,8 +6,7 @@
 ㅤ
 ㅤ
 
-      $\color{#9f8cd7}{\textsf{WIP}}$
-
+$\color{#F0F8FF}{\textsf{Alice Blue}}$
   
       ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
@@ -20,11 +19,7 @@
 <br clear="left"/>
 
 <img align="left" src="https://i.postimg.cc/DZQBPCWN/bottom.png">ㅤ
-ㅤ
-ㅤ
-ㅤ$\color{#9f8cd7}{\textsf{WIP}}$$
-ㅤ
-ㅤ$\color{#F0F8FF}{\textsf{Alice Blue}}$
+
 ㅤ
 ㅤ
 ㅤ
