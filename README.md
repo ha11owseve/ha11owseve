@@ -26,23 +26,3 @@ $\color{#d33185}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
 
 
 ㅤ<img src="https://i.postimg.cc/zBHzZZrY/pony-town-cerecere-trot-blinking-padded-ponyplush-4x-2-transparent.gif">
-ㅤ
-ㅤ
-ㅤㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-ㅤ
-
-
-
