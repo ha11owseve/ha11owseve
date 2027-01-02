@@ -3,17 +3,17 @@
 <div align="center">
   
   
-$\color{#ae9bc9}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
+$\color{#d33185}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
   
 ![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
 
 <details><summary>Interests</summary>    
-  $\color{#ae9bc9}{\textsf{Making Fiends, Yuyushiki, Sailor Moon, Tokyo Mew Mew, Winx Club, Arcane,}}$
-  $\color{#ae9bc9}{\textsf{Madoka Magica, Monster High/Ever After High,}}$
-  $\color{#ae9bc9}{\textsf{The Ghost and Molly McGee, Miraculous Ladybug,}}$
-  $\color{#ae9bc9}{\textsf{Star vs. the Forces of Evil, Lucky Star, League of legends,}}$
-  $\color{#ae9bc9}{\textsf{Doki Doki Literature Club, Splatoon[3], LDShadowLady,}}$
-  $\color{#ae9bc9}{\textsf{Empires SMP, Hermitcraft, Life Series}}$
+  $\color{#d33185}{\textsf{Making Fiends, Yuyushiki, Sailor Moon, Tokyo Mew Mew, Winx Club, Arcane,}}$
+  $\color{#d33185}{\textsf{Madoka Magica, Monster High/Ever After High,}}$
+  $\color{#d33185}{\textsf{The Ghost and Molly McGee, Miraculous Ladybug,}}$
+  $\color{#d33185}{\textsf{Star vs. the Forces of Evil, Lucky Star, League of legends,}}$
+  $\color{#d33185}{\textsf{Doki Doki Literature Club, Splatoon[3], LDShadowLady,}}$
+  $\color{#d33185}{\textsf{Empires SMP, Hermitcraft, Life Series}}$
   
   </details>
 
