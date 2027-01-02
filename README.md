@@ -25,8 +25,7 @@ $\color{#d33185}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
 <img src="https://i.postimg.cc/nhK2J9Lg/cerecere-stamp.gif">
 
 
-ㅤ<img src="https://i.postimg.cc/zBHzZZrY/pony-town-cerecere-trot-blinking-padded-ponyplush-4x-2-transparent.gif">ㅤ<img src="https://i.postimg.cc/Y9LrKKw5/pony-town-pallapalla-trot-blinking-padded-ponyplush-4x-transparent.gif
-">
+ㅤ<img src="https://i.postimg.cc/zBHzZZrY/pony-town-cerecere-trot-blinking-padded-ponyplush-4x-2-transparent.gif">ㅤ<img src="https://i.postimg.cc/Y9LrKKw5/pony-town-pallapalla-trot-blinking-padded-ponyplush-4x-transparent.gif">
 
 ㅤ
 ㅤ
