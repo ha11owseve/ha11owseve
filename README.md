@@ -5,7 +5,7 @@
   
 $\color{#d33185}{\textsf{19 | She Her | Autism + [Suspected] ADHD}}$
   
-![](https://komarev.com/ghpvc/?username=ha11owseve&color=ae9bc9&label=⋆˙⟡)
+![](https://komarev.com/ghpvc/?username=ha11owseve&color=d33185&label=⋆˙⟡)
 
 <details><summary>Interests</summary>    
   $\color{#d33185}{\textsf{Making Fiends, Yuyushiki, Sailor Moon, Tokyo Mew Mew, Winx Club, Arcane,}}$
